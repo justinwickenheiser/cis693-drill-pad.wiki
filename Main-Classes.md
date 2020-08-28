@@ -10,7 +10,7 @@
 * title: < varchar >
 * counts: < Integer >
 
-## DPPerformer --> Extends PaperJS <PointText>
+## DPPerformer --> Extends PaperJS < PointText >
 * performerId: < uuid >
 * drillNumber: < Integer >
 * dpPosition: {} --> See position breakdown below
