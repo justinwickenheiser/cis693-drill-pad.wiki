@@ -1,11 +1,12 @@
 ## MVP Requirements
-* have a grid / field
-* be able to create a chart
-* point/click to add performers
-* performers are draggable
+* have a grid / field (done)
+* be able to create a chart (done)
+* point/click to add performers (done)
+* performers are draggable (done)
 
 ## At a minimum this project must be able to (beyond the MVP):
-* add multiple performers at a time following some form of specified or drawn path
+* add multiple performers at a time following some form of specified or drawn path  
+  * Add multiple in shape of rectangle block (done)
 * move groups of performers at a time by applying standard marching moves
 * move groups of performers at a time in relation to a point(s) or drawn path
 * edit performer indicator labels (different letters for different instruments)
