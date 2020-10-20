@@ -5,8 +5,6 @@
 * performers are draggable (done)
 
 ## At a minimum this project must be able to (beyond the MVP):
-* print charts (save to pdf)
-
 ### Done
 * add multiple performers at a time following some form of specified or drawn path  
   * Add multiple in shape of rectangle block
@@ -19,6 +17,7 @@
 * save the state of the drill to a database to allow for future edits
 * load a drill from a database to allow for edits
 * view an animation of the moves from chart to chart
+* print charts (save to pdf)
 
 ## Features that are outside of the scope of this project:
 * collision detection of performers moving between charts
